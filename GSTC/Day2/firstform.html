@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Form</title>
+</head>
+<body>
+    <style>
+        
+        .gstc{
+            border: 2px solid#4a4a4a;
+            border-radius: 10px;
+            padding: 20px 40px;
+            margin: 20px auto;
+            background-color: lightgray;
+            width: 300px;
+        font-family: Arial, sans-serif;  
+        }
+        
+        .gstc label{
+         font-weight: bold;
+        color: #333;
+        }
+        .gstc input[type="text"],
+        .gstc input[type="email"],
+        .gstc input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .gstc textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-family: Arial, sans-serif;
+        }
+        .btn1, .btn2 {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        .btn1 {
+            background-color: #4CAF50;
+            color: white;
+        }
+        .btn2 {
+            background-color: rgb(213, 52, 52);
+            color: black;
+        }
+        btn1:hover{
+            background-color: #45a049;
+        }
+        .btn2{
+            background-color: #d43c3c;
+        color: white;
+        margin-left: 10px;
+        }
+        .btn2:hover{
+            background-color: #c9302c;
+        }
+    </style>
+    <center>
+    <form action="feedbackform.html" class="gstc">
+        Name: <input type="text" name="name" id="name"><br><br>
+    father Name: <input type="text" name="fathername" id="fathername"><br>
+    Good approach <br><br>
+    <label for="name">Name:</label>
+    <input type="text" id="name" placeholder="Enter Name" required><br><br>
+    <label for="fathername">Father Name:</label>
+    <input type="text" id="fathername" name="fathername"><br><br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required><br><br>
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required><br><br>
+    <input type="date"Date of Birth" required><br><br>
+    <input type="time" name="time" required><br><br>
+    <label for="Gender"></label>
+    Male:<input type="radio" id="male" name="gender">
+Female:<input type="radio" id="female" name="gender"><br><br>
+   Ohters <input type="radio"id="others" name="gender"><br><br>
+    <label for="resume ">Browse:</label>
+<input type="file" id="resume" name="resume"><br><br>
+<label for="Skills">Skills:</label>
+<input type="checkbox">Html <br>
+<input type="checkbox">CSS <br>
+<input type="checkbox">JavaScript <br>
+<textarea name="comments" id="comments" placeholder="Enter your comments here..."></textarea><br><br>
+<button type="submit" class="btn1">Submit</button>
+<button type="reset" class="btn2">Reset</button>
+</form>
+</center> 
+</body>
+</html>

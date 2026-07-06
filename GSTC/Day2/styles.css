@@ -1,0 +1,26 @@
+
+        .gstc{
+            background-color: lightgray;
+            width: 300px;
+            padding: 20px;  
+            border: 2px solid black;
+        }
+        #new1{
+            margin-top: 22px;
+        }
+       /* button{
+            border-radius: 10px;
+            background-color: lightblue;
+            color: black;
+        }*/
+        #submit{
+            border-radius: 10px;
+            background-color: lightblue;
+            color: black;
+        }
+        #reset{
+            border-radius: 10px;
+            background-color: rgb(213, 52, 52);
+            color: black;
+        }
+    
